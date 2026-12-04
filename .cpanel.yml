@@ -1,0 +1,12 @@
+---
+# cPanel Git Version Control deploy tasks for the static site.
+#
+# __CPANEL_USER__ is replaced with the real account name before the first deploy.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/__CPANEL_USER__/sites/gtarctic
+    - /bin/mkdir -p $DEPLOYPATH
+    # rsync so dotfiles come along and stale files are removed. This site has no
+    # runtime state, so --delete is safe and keeps retirements clean.
+    - /usr/bin/rsync -a --delete --exclude='.git' ./ $DEPLOYPATH/
+    - /bin/chmod -R u+rwX,g+rwX $DEPLOYPATH
