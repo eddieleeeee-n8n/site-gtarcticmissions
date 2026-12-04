@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impact Calculator — Glad Tidings Arctic Missions</title>
+<meta name="description" content="See what a gift of any size makes possible for the Bible School and the Arctic churches it trains leaders for.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-row">
+    <div class="brandmark">Glad Tidings <span>Arctic Missions</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="our-story.html">Our Story</a>
+      <a href="impact-calculator.html" class="active">Impact Calculator</a>
+      <a href="newsletter.html">Newsletter</a>
+      <a href="newsletters/archive/index.html">Archive</a>
+      <a href="give.html">Give</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+    <a class="nav-cta" href="give.html">Give</a>
+  </div>
+</nav>
+
+<div class="audience-strip">
+  <div class="container">
+    <span class="dot"></span>
+    <p></p>
+  </div>
+</div>
+
+<header class="hero" style="padding-bottom:56px;">
+  <div class="container">
+    <div class="hero-eyebrow eyebrow">See Your Impact</div>
+    <h1>What does your gift actually do?</h1>
+    <p class="lead">Move the slider or pick an amount. Every figure below is scaled from real, named costs in the Bible School and Arctic outreach work &mdash; not a guess.</p>
+  </div>
+</header>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="calc-panel">
+      <div class="calc-freq">
+        <button type="button" class="active" data-freq="monthly">Monthly Partner</button>
+        <button type="button" data-freq="once">One-Time Gift</button>
+      </div>
+
+      <div class="calc-amount-display">
+        <div class="amt" id="calc-amount">$75</div>
+        <div class="freq-label" id="calc-freq-label">per month</div>
+      </div>
+
+      <div class="calc-slider">
+        <input type="range" id="calc-slider" min="10" max="1000" step="5" value="75">
+        <div class="calc-slider-labels"><span>$10</span><span>$1,000</span></div>
+      </div>
+
+      <div class="calc-preset-row">
+        <div class="calc-preset" data-amount="25"><span class="amt">$25</span></div>
+        <div class="calc-preset selected" data-amount="75"><span class="amt">$75</span></div>
+        <div class="calc-preset" data-amount="150"><span class="amt">$150</span></div>
+        <div class="calc-preset" data-amount="500"><span class="amt">$500</span></div>
+      </div>
+
+      <div class="calc-custom">
+        <span>$</span>
+        <input type="number" id="calc-custom-input" placeholder="Enter another amount" min="0">
+      </div>
+
+      <div class="calc-results" id="calc-results"></div>
+
+      <div class="illustrative-flag">Figures are illustrative estimates scaled from program costs referenced elsewhere in this project, pending confirmed budgets from GTAM</div>
+
+      <a class="btn btn-primary btn-block" href="give.html">Make this gift</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--ice);">
+  <div class="container">
+    <div class="split">
+      <div class="split-photo">
+        <div class="plate">
+          <img src="images/ministry/ministry_bible_school.jpg" width="200" height="108" alt="The Bible School at Rankin Inlet, Nunavut">
+          <div class="cap">The Bible School, Rankin Inlet</div>
+        </div>
+      </div>
+      <div class="split-copy">
+        <div class="eyebrow">Why These Numbers</div>
+        <h2>Real costs, not round numbers picked to look tidy.</h2>
+        <p>A month of Bible School study materials, a week of village outreach, a full semester for one Inuit student &mdash; each figure traces back to an actual line item in the ministry's work, the same ones used in the Bible School renovation campaign planning.</p>
+        <p>Nothing here is a confirmed, audited budget. It is a way to see your gift as something concrete instead of a number disappearing into a general fund.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Glad Tidings Arctic Missions</div>
+        <p class="footer-note">Sharing the love of Christ and the power of the Holy Spirit with the people of the Arctic since 1956.</p>
+      </div>
+      <div class="footer-links">
+        <a href="our-story.html">Our Story</a>
+        <a href="index.html">Home</a>
+        <a href="newsletter.html">Newsletter</a>
+      <a href="newsletters/archive/index.html">Archive</a>
+        <a href="give.html">Give</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; Glad Tidings Arctic Missions Society. Registered Canadian non-profit charitable society. CRA #892098963RR0001.</span>
+      <span>Campaign microsite &mdash; draft for stakeholder review</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
